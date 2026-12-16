@@ -79,7 +79,7 @@ export const proxy = withCleeraPreview(
 );
 ```
 
-Render your page template under `app/cleera-preview/[[...path]]/page.tsx` using `previewCleera.CleeraSection` / `previewCleera.CleeraPage` with the original pathname, and pass `disabled={true}` to `<CleeraRuntime>` on preview routes.
+Render your page template under `app/cleera-preview/[[...path]]/page.tsx` using `previewCleera.CleeraSection` / `previewCleera.CleeraPage` with the original pathname, and pass `preview={true}` to `<CleeraRuntime>` on preview routes (so `window.__cleeraHost` and draft scripts/styles hydrate without loading live placements or emitting analytics).
 
 ## 5. Client Runtime & Cart Bridge (`src/components/cleera-client.tsx`)
 
