@@ -8,7 +8,7 @@
     {
       "name": "cleera",
       "source": "./",
-      "description": "Cleera storefront integration for Next.js App Router and Cleera MCP.",
+      "description": "Official Cleera plugin for storefront integration and Cleera MCP connectivity.",
       "version": "0.2.0",
       "author": {
         "name": "Cleera"

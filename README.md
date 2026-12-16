@@ -1,6 +1,6 @@
 # Cleera Plugin
 
-Official Cleera plugin for AI coding agents: Next.js App Router storefront integration (`@cleera/nextjs`) and OAuth-authenticated Cleera MCP connectivity (`https://mcp.cleera.app/mcp`).
+Official Cleera plugin for AI coding agents: storefront integration skills and OAuth-authenticated Cleera MCP connectivity (`https://mcp.cleera.app/mcp`).
 
 Works across **Cursor**, **Codex**, **Claude Code**, **Antigravity (AGY)**, and **OpenCode** from one package.
 
@@ -36,5 +36,5 @@ agy plugin install github:CleeraAI/cleera-plugin
 
 ## Included
 
-- **MCP Server (`https://mcp.cleera.app/mcp`):** OAuth-scoped to your Cleera organization.
-- **Skill `storefront` (`skills/storefront/SKILL.md`):** Guides installation, wiring, and production-build verification of `@cleera/nextjs` with `npx @cleera/nextjs doctor` and `npx @cleera/nextjs sync`.
+- **MCP Server (`https://mcp.cleera.app/mcp`):** OAuth-scoped to your Cleera organization (works across all Cleera stores).
+- **Skill `storefront` (`skills/storefront/SKILL.md`):** Detects your storefront stack and guides installation, wiring, and production-build verification (currently ships with the Next.js App Router guide for `@cleera/nextjs`; additional framework guides will be added in this same plugin).

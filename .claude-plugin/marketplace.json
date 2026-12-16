@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "cleera",
   "version": "0.2.0",
-  "description": "Official Cleera plugin marketplace for Next.js storefront integration and Cleera MCP connectivity.",
+  "description": "Official Cleera plugin marketplace for storefront integration and Cleera MCP connectivity.",
   "owner": {
     "name": "Cleera",
     "email": "support@cleera.co"
@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "cleera",
-      "description": "Install, verify, and maintain @cleera/nextjs on Next.js App Router storefronts and connect to Cleera over MCP.",
+      "description": "Integrate and verify Cleera on your storefront and connect to Cleera over MCP.",
       "source": "./"
     }
   ]

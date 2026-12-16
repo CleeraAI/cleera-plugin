@@ -3,9 +3,9 @@
   "name": "cleera",
   "displayName": "Cleera",
   "version": "0.2.0",
-  "description": "Integrate and verify @cleera/nextjs on Next.js App Router storefronts with the Cleera MCP server.",
+  "description": "Integrate Cleera into your storefront and connect your AI coding agent to the Cleera MCP server.",
   "suggestedPrompts": [
-    "Integrate @cleera/nextjs on this storefront and verify with doctor",
+    "Integrate Cleera on this storefront and verify the production build",
     "Check my Cleera storefront sync status",
     "Add a new Cleera section to my product page"
   ],
@@ -17,5 +17,5 @@
   },
   "homepage": "https://cleera.app",
   "repository": "https://github.com/CleeraAI/cleera-plugin",
-  "keywords": ["cleera", "nextjs", "storefront", "ecommerce", "mcp"]
+  "keywords": ["cleera", "storefront", "ecommerce", "mcp"]
 }

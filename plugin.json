@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cleera",
   "version": "0.2.0",
-  "description": "Cleera storefront integration and verification for Next.js App Router, paired with the Cleera MCP server.",
+  "description": "Official Cleera plugin for storefront integration and Cleera MCP connectivity.",
   "author": {
     "name": "Cleera",
     "url": "https://cleera.app"

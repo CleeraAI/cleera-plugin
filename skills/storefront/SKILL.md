@@ -1,22 +1,23 @@
 ---
 name: storefront
 description: >-
-  Integrate, verify, and maintain @cleera/nextjs on Next.js 15/16 App Router storefronts.
-  Use when installing @cleera/nextjs, wiring sections or pages, connecting cart/catalog hooks,
-  configuring consent or preview routing, or running @cleera/nextjs doctor and sync.
+  Integrate, verify, and maintain Cleera on e-commerce storefronts. Use when installing
+  Cleera (e.g., @cleera/nextjs), wiring sections or pages, connecting cart/catalog hooks,
+  configuring consent or preview routing, or running storefront verification and sync.
 ---
 
-# Cleera Storefront (`@cleera/nextjs`)
+# Cleera Storefront Integration
 
-Latest package: **`@cleera/nextjs`** (requires Next.js `>=15` and React `>=19` App Router; zero runtime dependencies).
-
-Read [references/nextjs.md](./references/nextjs.md) for the exact public API snippets before editing files.
+Inspect the storefront first, then follow the matching framework guide:
+- **Next.js App Router (`>=15`, React `>=19`):** Read [references/nextjs.md](./references/nextjs.md) and use **`@cleera/nextjs`** (zero runtime dependencies).
+- **Shopify themes:** Install via the Cleera Shopify App and theme app embed — no npm package is required.
+- **Other frameworks:** If the repo is not Next.js App Router or Shopify, explain which stack you detected and stop before editing so the engineer can confirm the right integration path.
 
 ## Step 1 — Inspect the Repository (Read-Only)
 
 Before changing any file, inspect the storefront (**never read `.env*` files or secrets**) and summarize what you found:
 
-1. **Next.js & routing:** Check `package.json` for `next` (`>=15`), `react` (`>=19`), TypeScript, and the package manager. Confirm App Router (`app/` or `src/app/`) and detect Next 16 `proxy.ts` vs Next 15 `middleware.ts`. If Pages Router only, stop and explain `@cleera/nextjs` requires App Router.
+1. **Framework & routing:** Detect the storefront framework, package manager, and TypeScript setup. For Next.js, verify `next` (`>=15`), `react` (`>=19`), App Router (`app/` or `src/app/`), and `proxy.ts` (Next 16) vs `middleware.ts` (Next 15).
 2. **Routes & exclusions:** Map locale prefixes, PLP/PDP/catch-all routes, and static/ISR exports (`revalidate`, `generateStaticParams`). List routes that must stay untouched (`/checkout`, `/payment`, `/account`, `/login`, `/admin`).
 3. **CMS preview:** Check for headless CMS SDKs or existing `draftMode()` usage. Never modify existing CMS draft-mode behavior.
 4. **Consent:** Detect the store's consent manager (e.g., OneTrust, Cookiebot, Didomi, custom context) and map analytics vs targeting consent categories.
