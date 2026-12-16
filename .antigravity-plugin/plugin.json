@@ -9,7 +9,7 @@
     "Check my Cleera storefront sync status",
     "Add a new Cleera section to my product page"
   ],
-  "category": ["Developer Tools", "E-Commerce"],
+  "category": "Developer Tools",
   "author": {
     "name": "Cleera",
     "email": "support@cleera.co",

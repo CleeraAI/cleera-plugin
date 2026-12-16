@@ -59,7 +59,7 @@ Always verify against a real production build (`npm run build && npm run start`)
 npx @cleera/nextjs doctor --base-url http://127.0.0.1:3000 --routes /
 ```
 
-*(Pass `--mock` when testing locally before connecting a live store; run `npx @cleera/nextjs doctor --help` for options.)*
+*(Pass `--mock` when testing locally before connecting a live store. For localized stores where `/` redirects or defaults to opt-out consent, pass non-redirecting opt-in routes such as `--routes /en-gb/home,/en-gb/shop`; set `CHROMIUM_PATH` if Playwright's bundled browser is not installed. Run `npx @cleera/nextjs doctor --help` for all options.)*
 
 Once deployed, sync the storefront declaration:
 
