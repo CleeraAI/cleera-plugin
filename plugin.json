@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cleera",
+  "version": "0.2.0",
+  "description": "Cleera storefront integration and verification for Next.js App Router, paired with the Cleera MCP server.",
+  "author": {
+    "name": "Cleera",
+    "url": "https://cleera.app"
+  },
+  "homepage": "https://cleera.app",
+  "license": "MIT",
+  "repository": "https://github.com/CleeraAI/cleera-plugin"
+}

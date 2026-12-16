@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cleera",
+  "displayName": "Cleera",
+  "version": "0.2.0",
+  "description": "Integrate and verify @cleera/nextjs on Next.js App Router storefronts with the Cleera MCP server.",
+  "suggestedPrompts": [
+    "Integrate @cleera/nextjs on this storefront and verify with doctor",
+    "Check my Cleera storefront sync status",
+    "Add a new Cleera section to my product page"
+  ],
+  "category": ["Developer Tools", "E-Commerce"],
+  "author": {
+    "name": "Cleera",
+    "email": "support@cleera.co",
+    "url": "https://cleera.app"
+  },
+  "homepage": "https://cleera.app",
+  "repository": "https://github.com/CleeraAI/cleera-plugin",
+  "keywords": ["cleera", "nextjs", "storefront", "ecommerce", "mcp"]
+}

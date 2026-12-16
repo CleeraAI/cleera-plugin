@@ -1,0 +1,18 @@
+{
+  "name": "cleera",
+  "owner": {
+    "name": "Cleera",
+    "email": "support@cleera.co"
+  },
+  "plugins": [
+    {
+      "name": "cleera",
+      "source": "./",
+      "description": "Cleera storefront integration for Next.js App Router and Cleera MCP.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Cleera"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cleera": {
+      "type": "http",
+      "url": "https://mcp.cleera.app/mcp"
+    }
+  }
+}

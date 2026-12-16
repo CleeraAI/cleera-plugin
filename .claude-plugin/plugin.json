@@ -1,0 +1,13 @@
+{
+  "name": "cleera",
+  "version": "0.2.0",
+  "description": "Cleera storefront integration and verification for Next.js App Router, paired with the Cleera MCP server.",
+  "author": {
+    "name": "Cleera",
+    "email": "support@cleera.co"
+  },
+  "homepage": "https://cleera.app",
+  "privacyPolicyUrl": "https://cleera.app/privacy",
+  "license": "MIT",
+  "skills": "./skills/"
+}

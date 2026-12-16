@@ -1,0 +1,21 @@
+{
+  "name": "cleera",
+  "version": "0.2.0",
+  "description": "Cleera storefront integration and verification for Next.js App Router, paired with the Cleera MCP server.",
+  "author": {
+    "name": "Cleera"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cleera",
+    "shortDescription": "Install and verify @cleera/nextjs on your storefront.",
+    "longDescription": "Ultra-thin Next.js App Router integration, local production-build E2E verification, security/privacy review pack generation, and Cleera MCP connectivity.",
+    "developerName": "Cleera",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "Integrate and verify @cleera/nextjs on this storefront."
+  }
+}
