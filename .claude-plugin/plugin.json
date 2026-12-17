@@ -1,13 +1,13 @@
 {
   "name": "cleera",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Official Cleera plugin for storefront integration and Cleera MCP connectivity.",
   "author": {
     "name": "Cleera",
     "email": "support@cleera.co"
   },
   "homepage": "https://cleera.app",
-  "privacyPolicyUrl": "https://cleera.app/privacy",
+  "privacyPolicyUrl": "https://cleera.app/privacy-policy",
   "license": "MIT",
   "skills": "./skills/"
 }

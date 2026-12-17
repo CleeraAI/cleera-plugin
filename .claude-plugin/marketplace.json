@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "cleera",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Official Cleera plugin marketplace for storefront integration and Cleera MCP connectivity.",
   "owner": {
     "name": "Cleera",
